@@ -1,0 +1,2 @@
+# RFC 4226 / 6238 published test key, not a real account
+otpauth://totp/Example:demo?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ
